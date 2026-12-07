@@ -5,7 +5,7 @@ Full Stack Developer at [Jarvi](https://jarvi.tech) since 2025, an ATS and CRM f
 ## Projects
 
 - [floe](https://github.com/Jszigeti/floe) turns the iCloud storage you already pay for into a real versioned backup. Go, MIT, CI, dated releases, used daily since July 2026.
-- [launchts](https://github.com/Jszigeti/launchts) is an interactive CLI that scaffolds a production-ready TypeScript project in seconds. On [npm](https://www.npmjs.com/package/launchts), Vitest suite, CI.
+- [launchts](https://github.com/Jszigeti/launchts) is an interactive CLI that scaffolds a production-ready TypeScript project in seconds. Now archived, still installable from [npm](https://www.npmjs.com/package/launchts).
 - Occasional contributor to [react-admin](https://github.com/marmelab/react-admin/pulls?q=author%3AJszigeti), the admin framework we use at work.
 
 ## How I work
